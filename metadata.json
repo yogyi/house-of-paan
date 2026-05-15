@@ -1,0 +1,8 @@
+{
+  "name": "HOP - Royal Indian Paan",
+  "description": "A luxury boutique experience for handcrafted, premium Indian paan, blending heritage with modern minimalist design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
